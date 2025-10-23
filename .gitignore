@@ -1,0 +1,77 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+.env
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and caches
+logs/
+*.log
+*.out
+*.err
+*.tmp
+.cache/
+*.pkl
+*.npy
+*.npz
+
+# Data and model outputs
+data/
+datasets/
+outputs/
+checkpoints/
+runs/
+wandb/
+tensorboard/
+mlruns/
+*.ckpt
+*.pt
+*.pth
+
+# System / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Coverage / testing
+htmlcov/
+.coverage
+.tox/
+.nox/
+pytest_cache/
+junit.xml
+
+# Distribution / packaging
+*.manifest
+*.spec
+
+# Docs
+_site/
+docs/_build/
+
+# Misc
+*.bak
+*.old
+*.orig
+*.rej
+
